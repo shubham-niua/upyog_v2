@@ -1,0 +1,11 @@
+@use "../utils/variables" as *;
+
+.page-loader {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  font-size: 18px;
+  font-weight: 600;
+  color: $color-primary;
+  background: $bg-default;
+}

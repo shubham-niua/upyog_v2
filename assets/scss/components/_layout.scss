@@ -1,0 +1,8 @@
+@use "../utils/variables" as *;
+@use "../utils/mixins" as *;
+
+.layout {
+    display: flex;
+    background: $bg-secondary;
+    height: 100dvh;
+}

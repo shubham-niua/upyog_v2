@@ -1,0 +1,12 @@
+// UTILS
+@use "./utils/globals" as *;
+
+// COMPONENTS
+@use "./components/loader" as *;
+@use "./components/button" as *;
+@use "./components/form" as *;
+@use "./components/layout" as *;
+@use "./components/sidebar" as *;
+
+// PAGES
+@use "./pages/onboarding" as *;

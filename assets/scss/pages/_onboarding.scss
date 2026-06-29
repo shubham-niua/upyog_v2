@@ -1,0 +1,382 @@
+@use "../utils/variables" as *;
+@use "../utils/mixins" as *;
+
+.onboarding {
+  position: relative;
+  z-index: 0;
+  min-height: 100dvh;
+  padding: 20px;
+  background-color: $bg-default;
+  
+  // background-image: url("../images/onboarding-bg_v2_mobile.jpg");
+  // background-position: bottom center;
+  // background-repeat: no-repeat;
+
+  &::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background:
+      $bg-default
+      url("../images/onboarding-bg_v2_mobile.jpg")
+      bottom center / contain no-repeat;
+    pointer-events: none;
+  }
+
+  @include tablet {
+    display: flex;
+    padding: 0;
+
+    // background-image: url("../images/onboarding-bg_v2.jpg");
+
+    &::before {
+      background-image: url("../images/onboarding-bg_v2.jpg");
+      background-size: cover;
+    }
+  }
+
+  &__content {
+    @include tablet {
+      width: 43%;
+      display: flex;
+      justify-content: center;
+      padding: 56px 0;
+    }
+
+    @include desktop {
+      width: 40%;
+    }
+  }
+
+  &__content-wrapper {
+    @include tablet {
+      width: 400px;
+      max-width: 85%;
+    }
+
+    @include desktop {
+      max-width: 80%;
+    }
+  }
+
+  &__logo {
+    display: inline-flex;
+
+    img {
+      display: block;
+      max-width: 160px;
+      height: auto;
+
+      @include tablet {
+        max-width: 200px;
+      }
+    }
+  }
+
+  &__title {
+    margin: 10px 0;
+    color: $text-primary;
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 1.25;
+    letter-spacing: -0.02em;
+
+    @include desktop {
+      margin: 17px 0 22px;
+      font-size: 44px;
+      line-height: 1.23;
+      letter-spacing: -0.008em;
+    }
+
+    span {
+      display: block;
+      color: $text-secondary;
+    }
+  }
+
+  &__subtitle {
+    color: $text-default;
+    font-size: 16px;
+    line-height: 24px;
+
+    @include tablet {
+      font-size: 22px;
+      line-height: 1.55;
+    }
+
+    span {
+      display: block;
+    }
+  }
+
+  &__features {
+    display: none;
+    flex-direction: column;
+    gap: 24px;
+    margin: 42px 0 0;
+    padding: 0;
+    list-style: none;
+
+    @include tablet {
+      display: flex;
+    }
+  }
+
+  &__feature {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 2px;
+    border-radius: $radius-md;
+    background: rgba($color-light, 0.6);
+
+    @include tablet {
+      gap: 8px;
+    }
+
+    @include desktop {}
+  }
+
+  &__feature-icon {
+    flex: 0 0 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    background-color: $bg-light;
+    border: 1.5px solid $border-light;
+    border-radius: $radius-md;
+
+    img {
+      display: block;
+      width: 24px;
+      height: 24px;
+    }
+  }
+
+  &__feature-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  &__feature-title {
+    margin: 0;
+    color: $color-dark;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.4;
+  }
+
+  &__feature-text {
+    margin: 0;
+    color: $text-light;
+    font-size: 14px;
+    line-height: 1.43;
+  }
+
+  &__form {
+    margin-top: 20px;
+
+    @include tablet {
+      width: 55%;
+      display: flex;
+      justify-content: center;
+      margin-top: 0;
+    }
+
+    @include desktop {
+      width: 60%;
+    }
+  }
+
+  &__form-wrapper {
+    padding: 20px;
+    background-color: rgba($color-light, 0.5);
+    border-radius: $radius-md;
+    box-shadow: $shadow-default;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    @include tablet {
+      width: 560px;
+      max-width: 80%;
+      min-height: 100%;
+      padding: 30px;
+      border-radius: 0;
+      gap: 22px;
+    }
+
+    @include desktop {
+      padding: 45px 48px;
+    }
+  }
+
+  &__form-header {
+    h2 {
+      margin: 0 0 8px;
+      color: $color-dark;
+      font-size: 18px;
+      font-weight: 600;
+      line-height: 20px;
+
+      @include tablet {
+        margin-bottom: 14px;
+        font-size: 24px;
+        line-height: 1.2;
+      }
+    }
+
+    p {
+      margin: 0;
+      color: $color-dark;
+      font-size: 14px;
+      line-height: 20px;
+
+      @include tablet {
+        font-size: 16px;
+        line-height: 1.5;
+      }
+    }
+  }
+
+  &__form-footer {
+    margin-top: auto;
+
+    p {
+      margin-top: 10px;
+      text-align: center;
+      font-size: 12px;
+      font-weight: 400;
+      line-height: 20px;
+      color: $text-light;
+      display: flex;
+      align-items: center;
+      column-gap: 4px;
+      justify-content: center;
+
+      @include tablet {
+        margin-top: 12px;
+        font-size: 13px;
+      }
+    }
+
+    .separator {
+      font-size: 12px;
+      color: $text-light;
+      font-weight: 600;
+      width: 100%;
+      text-align: center;
+      position: relative;
+
+      @include tablet {
+        font-size: 16px;
+      }
+
+      &::before, &::after {
+        content: '';
+        width: 30%;
+        height: 1px;
+        border-top: 1px dashed $text-light;
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+      }
+
+      &::before {
+        left: calc(20% - 27px);
+      }
+
+      &::after {
+        right: calc(20% - 27px);
+      }
+    }
+
+    .button-group {
+      display: flex;
+      flex-direction: column;
+      row-gap: 10px;
+
+      @include tablet {
+        row-gap: 26px;
+      }
+    }
+  }
+}
+
+.languages {
+  display: flex;
+  gap: 8px;
+
+  @include desktop {
+    gap: 14px;
+  }
+
+  button {
+    cursor: pointer;
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+    border-radius: 8px;
+    background: $border-languages;
+    border: 1.5px solid $border-languages;
+
+    img {
+      width: 18px;
+
+      @include desktop {
+        width: auto;
+      }
+    }
+
+    @include desktop {
+      width: 48px;
+      height: 48px;
+    }
+  }
+
+  ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    gap: 8px;
+
+    @include desktop {
+      gap: 14px;
+    }
+
+    li {
+      width: calc(100% / 3);
+      font-weight: 500;
+      color: $text-default;
+      font-size: 12px;
+      display: flex;
+      align-items: center;
+      border-radius: 8px;
+      gap: 4px;
+      background: $color-light;
+      justify-content: center;
+      cursor: pointer;
+      position: relative;
+      border: 1.5px solid $border-languages;
+      height: 40px;
+
+      @include desktop {
+        font-size: 15px;
+        height: 48px;
+      }
+
+      &.selected {
+        background: $button-primary-gradient;
+        background: $button-languages-gradient;
+        color: $color-light;
+        pointer-events: none;
+        border-color: transparent;
+      }
+    }
+  }
+}

@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./assets/favicon/favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./assets/css/style.css" />
+    <script src="./assets/scripts/onboarding.js"></script>
+    <title>UPYOG</title>
+  </head>
+  <body>
+    <section class="onboarding">
+      <aside class="onboarding__content">
+        <div class="onboarding__content-wrapper">
+          <a
+            class="onboarding__logo"
+            href="./login.html"
+            title="Urban Platform for deliverY of Online Governance"
+          >
+            <img
+              src="./assets/images/logo-secondary.png"
+              alt="Urban Platform for deliverY of Online Governance"
+            />
+          </a>
+
+          <h1 class="onboarding__title">
+            One Platform <span>Many Services</span>
+          </h1>
+
+          <p class="onboarding__subtitle">
+            Choose your details to <span>get started</span>
+          </p>
+
+          <ul class="onboarding__features">
+            <li class="onboarding__feature">
+              <div class="onboarding__feature-icon">
+                <img src="./assets/icons/easy-access.svg" alt="" />
+              </div>
+              <div class="onboarding__feature-info">
+                <h3 class="onboarding__feature-title">Easy Access</h3>
+                <p class="onboarding__feature-text">
+                  All your services in one place
+                </p>
+              </div>
+            </li>
+
+            <li class="onboarding__feature">
+              <div class="onboarding__feature-icon">
+                <img src="./assets/icons/easy-access.svg" alt="" />
+              </div>
+              <div class="onboarding__feature-info">
+                <h3 class="onboarding__feature-title">Secure &amp; Trusted</h3>
+                <p class="onboarding__feature-text">
+                  Your data is safe with us
+                </p>
+              </div>
+            </li>
+
+            <li class="onboarding__feature">
+              <div class="onboarding__feature-icon">
+                <img src="./assets/icons/easy-access.svg" alt="" />
+              </div>
+              <div class="onboarding__feature-info">
+                <h3 class="onboarding__feature-title">Quick &amp; Simple</h3>
+                <p class="onboarding__feature-text">Login in minutes</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </aside>
+
+      <aside class="onboarding__form">
+        <div class="onboarding__form-wrapper">
+          <div class="onboarding__form-header">
+            <h2>Register to UPYOG</h2>
+            <p>
+              Provide the name of the person to make your experience more personalised
+            </p>
+          </div>
+
+          <div class="onboarding__form-body">
+            <div class="form-group">
+              <label>Full Name</label>
+              
+              <div class="form-field">
+                <input type="text" placeholder="Enter your full name" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label>Date of Birth</label>
+
+              <div class="form-field">
+                <input type="text" placeholder="DD-MM-YYYY" />
+                <em><img src="./assets/icons/calendar.svg" alt="Date of Birth" /></em>
+              </div>
+
+              <p class="helper-text">
+                <img
+                  src="./assets/icons/info.svg"
+                  alt="We will send an OTP for verification"
+                />
+                Minimum age should be 18 years
+              </p>
+            </div>
+          </div>
+
+          <div class="onboarding__form-footer">
+            <div class="button-group">
+              <button type="button" onclick="redirectToPage('otp.html')" class="button primary">Continue</button>
+            </div>
+            <p>
+              <img
+                src="./assets/icons/secure.svg"
+                alt="Your information is safe and secure with UPYOG"
+              />
+              Your information is safe and secure with us.
+            </p>
+          </div>
+        </div>
+      </aside>
+    </section>
+  </body>
+</html>
