@@ -66,7 +66,7 @@
         }
 
         .wrapper {
-          max-height: 600px;
+          max-height: calc(100% - (27px + 78px + 60px + 48px)); // logo, user-info, gap between elements, logout button
         }
 
         .button {

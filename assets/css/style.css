@@ -393,7 +393,7 @@ input::placeholder {
     width: calc(100% + 12px);
   }
   .layout__sidebar.collapsed .wrapper {
-    max-height: 600px;
+    max-height: calc(100% - 213px);
   }
   .layout__sidebar.collapsed .button {
     font-size: 0;
