@@ -5,4 +5,33 @@
     display: flex;
     background: $bg-secondary;
     height: 100dvh;
+
+    &__sidebar {
+        width: $sidebar-width;
+        position: fixed;
+        top: 0;
+        height: 100%;
+        z-index: 1;
+        @include transition();
+        
+
+        &:not(.collapsed) {
+            right: 0
+        }
+
+        @include tablet {
+            position: static;
+            height: auto;
+            transition: none;
+        }
+
+        &.collapsed {
+            right: -$sidebar-width;
+        }
+    }
+
+    &__content {
+        flex: 1;
+        // @include transition('flex');
+    }
 }

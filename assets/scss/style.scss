@@ -7,6 +7,10 @@
 @use "./components/form" as *;
 @use "./components/layout" as *;
 @use "./components/sidebar" as *;
+@use "./components/header" as *;
+@use "./components/notifications" as *;
+@use "./components/user-dropdown" as *;
 
 // PAGES
 @use "./pages/onboarding" as *;
+@use "./pages/dashboard" as *;

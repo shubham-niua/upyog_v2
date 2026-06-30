@@ -1,0 +1,407 @@
+@use "../utils/variables" as *;
+@use "../utils/mixins" as *;
+
+.dashboard {
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  height: calc(100% - ($header-height - 20px));
+  overflow: auto;
+
+  @include desktop {
+    height: calc(100% - $header-height);
+  }
+
+  @include large-desktop {
+    padding: 20px;
+  }
+
+  &__hero {
+    position: relative;
+    background-size: cover;
+    padding: 24px;
+    border-radius: 12px;
+    background-position: center top;
+
+    @include desktop {
+      background-position: right top;
+      padding: 40px;
+    }
+
+    & > img {
+      display: block;
+      width: 100%;
+      max-width: 100%;
+    }
+
+    .hero-content {
+      // position: absolute;
+      // top: 50%;
+      // transform: translateY(-50%);
+      // left: 40px;
+
+      h1 {
+        font-size: 32px;
+        line-height: 36px;
+        font-weight: 800;
+        letter-spacing: 0.01em;
+        color: #ffffff;
+        margin-bottom: 5px;
+
+        @include tablet {
+          font-size: 44px;
+          line-height: 52px;
+        }
+
+        @include desktop {
+          font-size: 64px;
+          line-height: 72px;
+        }
+
+        & + p {
+          font-size: 18px;
+          line-height: 28px;
+          font-weight: 400;
+          color: #ffffff;
+          letter-spacing: 0.01em;
+          margin-bottom: 12px;
+
+          @include tablet {
+            font-size: 24px;
+            line-height: 34px;
+            margin-bottom: 28px;
+            max-width: 345px;
+          }
+
+          @include desktop {
+            max-width: 310px;
+          }
+
+          span {
+            font-weight: 500;
+            color: #fedd15;
+          }
+        }
+      }
+    }
+
+    .hero-stats {
+      background: rgba($color: #fff, $alpha: 1);
+      display: flex;
+      border-radius: 10px;
+      flex-direction: column;
+      padding: 5px;
+
+      @include tablet {
+        display: inline-flex;
+        flex-direction: row;
+        padding: 5px 0;
+      }
+
+      &__item {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 12px;
+        min-width: 180px;
+        border: 1px solid rgba($color: #f0e9f7, $alpha: 1);
+
+        border-radius: 10px;
+
+        border-left-width: 0;
+        border-right-width: 0;
+
+        @include tablet {
+          border-left-width: 1px;
+          border-right-width: 1px;
+          border-top-width: 0;
+          border-bottom-width: 0;
+          padding: 2px 8px;
+          min-width: 1px;
+        }
+
+        @include desktop {
+          padding: 8px 16px;
+          min-width: 180px;
+        }
+
+        &.pending-requests {
+          .hero-stats {
+            &__icon {
+              background: #fff1e8;
+            }
+
+            &__count {
+              color: #f28a3d;
+            }
+          }
+        }
+
+        &.services {
+          .hero-stats {
+            &__icon {
+              background: #fdecec;
+            }
+
+            &__count {
+              color: #d85a5a;
+            }
+          }
+        }
+
+        &:first-of-type {
+          border-top-width: 0;
+          @include tablet {
+            border-left-width: 0;
+            border-top-width: 1px;
+          }
+        }
+
+        &:last-of-type {
+          border-bottom-width: 0;
+          @include tablet {
+            border-right-width: 0;
+            border-bottom-width: 1px;
+          }
+        }
+      }
+
+      &__icon {
+        height: 48px;
+        width: 48px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: #f0e9f7;
+
+        @include tablet {
+          height: 40px;
+          width: 40px;
+        }
+
+        @include desktop {
+          height: 48px;
+          width: 48px;
+        }
+      }
+
+      &__count {
+        font-size: 22px;
+        color: #584f74;
+        line-height: 28px;
+        font-weight: 600;
+
+        @include tablet {
+          font-size: 18px;
+        }
+
+        @include desktop {
+          font-size: 22px;
+        }
+      }
+
+      &__label {
+        font-size: 13px;
+        color: #5f5875;
+        line-height: 18px;
+        font-weight: 400;
+
+        @include tablet {
+          font-size: 10px;
+        }
+
+        @include desktop {
+          font-size: 13px;
+        }
+      }
+    }
+  }
+
+  .dashboard-activity {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    
+    @include desktop {
+      gap: 10px;
+    }
+
+    @include large-desktop {
+      flex-direction: row;
+      gap: 20px;
+    }
+
+    &__card {
+      width: 100%;
+      border: 1px solid #e8e1f0;
+      border-radius: 12px;
+      background: #ffffff;
+      padding: 20px;
+
+      @include large-desktop {
+        width: calc((100% - 40px) / 3);
+      }
+
+      .button {
+        font-size: 13px;
+        height: 40px;
+        span {
+          color: #584f74;
+        }
+      }
+
+      h3 {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        font-size: 17px;
+        font-weight: 700;
+        line-height: 24px;
+        color: #151034;
+        margin-bottom: 15px;
+
+        a {
+          color: #584f74;
+          font-size: 12px;
+          text-decoration: underline;
+          line-height: normal;
+          font-weight: 600;
+        }
+      }
+    }
+
+    .activity-list {
+      margin-bottom: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+
+      @include large-desktop {
+        max-height: 195px;
+        overflow: auto;
+      }
+
+      &__with-border {
+        gap: 8px;
+        .activity-list__item {
+          & + .activity-list__item {
+            padding-top: 8px;
+            border-top: 1px solid #e8e1f0;
+          }
+        }
+      }
+
+      &__item {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+
+        .button {
+          width: 76px;
+          height: 27px;
+          border-radius: 6px;
+          font-size: 11px;
+        }
+
+        span {
+          &:not(.status-badge) {
+            font-size: 11px;
+            line-height: 14px;
+            color: $text-light;
+            // align-self: self-start;
+          }
+          &.status-badge {
+            font-size: 11px;
+            line-height: 11px;
+            font-weight: 600;
+            min-width: 76px;
+            height: 27px;
+            padding: 0 8px;
+            border-radius: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            &--paid {
+              color: #38a169;
+              background-color: #e7f8ef;
+            }
+
+            &--in-review {
+              color: #dd8a00;
+              background-color: #fff4d9;
+            }
+
+            &--approved {
+              color: #3182ce;
+              background-color: #eaf4ff;
+            }
+
+            &--rejected {
+              color: #d85a5a;
+              background-color: #fdecec;
+            }
+          }
+        }
+      }
+
+      &__icon {
+        width: 36px;
+        height: 36px;
+        border-radius: 50%;
+        background: #f0e9f7;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        strong {
+          font-size: 14px;
+          line-height: auto;
+          color: #584f74;
+        }
+
+        em {
+          font-size: 10px;
+          line-height: auto;
+          color: #584f74;
+          font-style: normal;
+        }
+
+        &.rounded {
+          border-radius: 8px;
+          flex-direction: column;
+          gap: 2px;
+          height: 48px;
+          width: 48px;
+        }
+      }
+
+      &__content {
+        flex: 1;
+        h4 {
+          font-size: 12px;
+          font-weight: 600;
+          color: #21182c;
+          line-height: 16px;
+          margin-bottom: 2px;
+        }
+
+        p {
+          font-size: 11px;
+          font-weight: 400;
+          line-height: 14px;
+          color: #5f5875;
+
+          & + p {
+            margin-top: 2px;
+          }
+        }
+      }
+
+      &_text {
+      }
+    }
+  }
+}

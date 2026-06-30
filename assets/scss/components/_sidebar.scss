@@ -3,13 +3,17 @@
 
 .layout {
   &__sidebar {
-    width: $sidebar-width;
     background: $color-light;
     padding: 30px 12px;
     display: flex;
     flex-direction: column;
 		flex-wrap: wrap;
     gap: 20px;
+    border-right: 1px solid #E8E1F0;
+
+    * {
+      @include transition();
+    }
 
 		.menu {
 			padding: 0;
@@ -24,49 +28,67 @@
 			}
 		}
 
-		&.collapsed {
-			width: $sidebar-width-collapsed;
-			padding: 24px 6px 6px;
-			// gap: 10px;
+    &.collapsed {
+      @include tablet {
+        width: $sidebar-width-collapsed;
+        padding: 24px 6px 6px;
+        // gap: 10px;
 
-			.user-info {
-				gap: 8px;
-				
-				.user-icon {
-					width: 48px;
-					height: 48px;
-					margin-bottom: 0;
-				}
-			}
+        .logo {
+          img {
+            &:first-child {
+              display: none;
+            }
 
-			.divider {
-				margin: 10px -6px;
-      	width: calc(100% + 12px);
-			}
+            &:last-child {
+              display: block;
+            }
+          }
+        }
 
-			.wrapper {
-				max-height: 600px;
-			}
+        .user-info {
+          gap: 8px;
+          
+          .user-icon {
+            width: 48px;
+            height: 48px;
+            margin-bottom: 0;
+          }
 
-			.button {
-				font-size: 0;
+          span {
+            display: none;
+          }
+        }
 
-				span {
-					gap: 0;
-				}
-			}
+        .divider {
+          margin: 10px -6px;
+          width: calc(100% + 12px);
+        }
 
-			ul {
-				li {
-					a {
-						font-size: 0;
-						justify-content: center;
-						padding: 0;
-						border-radius: 4px;
-					}
-				}
-			}
-		}
+        .wrapper {
+          max-height: 600px;
+        }
+
+        .button {
+          font-size: 0;
+
+          span {
+            gap: 0;
+          }
+        }
+
+        ul {
+          li {
+            a {
+              font-size: 0;
+              justify-content: center;
+              padding: 0;
+              border-radius: 4px;
+            }
+          }
+        }
+      }
+    }
 
     .logo {
       display: flex;
@@ -74,10 +96,20 @@
       justify-content: center;
 			height: 27px;
 
+      @include transition();
+
       img {
 				object-fit: contain;
         width: 100%;
-				height: 100%
+				height: 100%;
+
+        &:first-child {
+          display: block;
+        }
+
+        &:last-child {
+          display: none;
+        }
       }
     }
 

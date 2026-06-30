@@ -1,0 +1,112 @@
+@use "../utils/variables" as *;
+@use "../utils/mixins" as *;
+
+.user-dropdown {
+  position: relative;
+  display: inline-block;
+  margin-left: 12px;
+
+  @include tablet {
+    margin-left: 0;
+  }
+
+  &__toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+  }
+
+  &__avatar {
+    width: 40px;
+    background-color: #F0E9F7;
+    height: 40px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    display: flex;
+    align-items: end;
+    justify-content: center;
+
+    img {
+        height: 28px;
+    }
+  }
+
+  &__name {
+    color: #21182C;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 22px;
+    white-space: nowrap;
+    display: none;
+
+    @include large-desktop {
+      display: block;
+    }
+  }
+
+  &__arrow {
+    width: 10px;
+    display: none;
+    transition: transform 0.25s ease;
+
+    @include large-desktop {
+      display: block;
+    }
+  }
+
+  &__menu {
+    position: absolute;
+    top: calc(100% + 12px);
+    right: 0;
+    min-width: 220px;
+    padding: 8px;
+    border-radius: 14px;
+    background: #ffffff;
+    box-shadow: 0 12px 32px rgba(23, 18, 43, 0.14);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(8px);
+    transition: 0.25s ease;
+    z-index: 20;
+  }
+
+  &__item {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    padding: 12px 14px;
+    border: 0;
+    border-radius: 10px;
+    background: transparent;
+    color: #17122b;
+    font-size: 13px;
+    font-weight: 500;
+    text-align: left;
+    text-decoration: none;
+    cursor: pointer;
+
+    &:hover {
+      background: #f5f0fb;
+    }
+
+    &--logout {
+      color: #d92d20;
+    }
+  }
+
+  &--open {
+    .user-dropdown__menu {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    .user-dropdown__arrow {
+      transform: rotate(180deg);
+    }
+  }
+}
