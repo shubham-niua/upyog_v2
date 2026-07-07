@@ -9,6 +9,109 @@
   height: calc(100% - ($header-height - 20px));
   overflow: auto;
 
+  &__summary {
+    display: flex;
+    gap: 1rem;
+
+    .welcome-user {
+      flex: 2;
+      display: flex;
+      gap: 1rem;
+      flex-shrink: 0;
+      justify-content: space-between;
+      border-radius: 12px;
+      background-color: #eaf4ff;
+      align-items: center;
+      border: 1px solid #e8e1f0;
+      padding: 0 24px;
+
+      span {
+        display: block;
+      }
+
+      p {
+        font-weight: 700;
+        line-height: 130%;
+        font-size: 24px;
+        margin-bottom: 8px;
+      }
+
+      strong {
+        font-weight: 400;
+        white-space: nowrap;
+        font-size: 14px;
+      }
+
+      svg {
+        width: 50px;
+        color: #3182ce
+      }
+    }
+
+    &-card {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      // width: 200px;
+      justify-content: center;
+      align-items: center;
+      gap: 0.5rem;
+      border-radius: 12px;
+      // border: 1px solid #e8e1f0;
+      padding: 16px 0;
+
+      h3 {
+        font-size: 13px;
+        // color: $text-light;
+        line-height: 18px;
+        font-weight: 600;
+
+        @include tablet {
+          font-size: 10px;
+        }
+
+        @include desktop {
+          font-size: 13px;
+        }
+      }
+
+      p {
+        font-size: 22px;
+        color:#595074;
+        line-height: 28px;
+        font-weight: 600;
+
+        @include tablet {
+          font-size: 18px;
+        }
+
+        @include desktop {
+          font-size: 22px;
+        }
+      }
+
+      span {
+        height: 48px;
+        width: 48px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: #f0e9f7;
+
+        @include tablet {
+          height: 40px;
+          width: 40px;
+        }
+
+        @include desktop {
+          height: 48px;
+          width: 48px;
+        }
+      }
+    }
+  }
+
   @include desktop {
     height: calc(100% - $header-height);
   }
@@ -411,6 +514,50 @@
       }
 
       &_text {
+      }
+    }
+  }
+}
+
+
+.drafts {
+  &__item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 0;
+    border-bottom: 1px solid #e8e1f0;
+
+    &:last-child {
+      border-bottom: none;
+    }
+
+    span {
+      font-size: 12px;
+      font-weight: 600;
+      color: $text-secondary;
+      width: 30px;
+      text-align: center;
+    }
+
+    &__content {
+      h4 {
+        font-size: 13px;
+        font-weight: 600;
+        color: $text-default;
+        line-height: 18px;
+        margin-bottom: 2px;
+      }
+
+      p {
+        font-size: 11px;
+        font-weight: 400;
+        line-height: 14px;
+        color: $text-light;
+
+        & + p {
+          margin-top: 2px;
+        }
       }
     }
   }
