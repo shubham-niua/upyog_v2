@@ -84,9 +84,12 @@
               >
             </li>
             <li>
-              <a href="#"><img src="./assets/icons/chb.svg" alt="CHB" />Community Hall Booking</a>
+              <a href="#"
+                ><img src="./assets/icons/chb.svg" alt="CHB" />Community Hall
+                Booking</a
+              >
             </li>
-            <li>
+            <!-- <li>
               <a href="#"><img src="./assets/icons/cm.svg" alt="CM" />Construction &amp; Demolition</a>
             </li>
             <li>
@@ -100,7 +103,7 @@
             </li>
             <li>
               <a href="#"><img src="./assets/icons/property-tax.svg" alt="Property Tax" />Property Tax</a>
-            </li>
+            </li> -->
           </ul>
 
           <!-- Sidebar menu divider -->
@@ -168,6 +171,19 @@
             />
           </div>
 
+          <!-- Global search field -->
+          <div class="form-field">
+            <em
+              ><img
+                src="./assets/icons/search.svg"
+                alt="Search services, applications, documents..."
+            /></em>
+            <input
+              type="text"
+              placeholder="Search services, applications, documents..."
+            />
+          </div>
+
           <!-- City selection dropdown -->
           <div class="custom-dropdown" data-dropdown>
             <button class="custom-dropdown__toggle" type="button">
@@ -189,24 +205,19 @@
             </ul>
           </div>
 
-          <!-- Global search field -->
-          <div class="form-field">
-            <em
-              ><img
-                src="./assets/icons/search.svg"
-                alt="Search services, applications, documents..."
-            /></em>
-            <input
-              type="text"
-              placeholder="Search services, applications, documents..."
-            />
-          </div>
+          <!-- Header divider -->
+          <div class="divider"></div>
 
           <!-- Language selection dropdown -->
-          <div class="custom-dropdown" data-dropdown>
+          <div
+            class="custom-dropdown custom-dropdown--icon-only"
+            data-dropdown
+          >
             <button class="custom-dropdown__toggle" type="button">
-              <span class="custom-dropdown__text">English</span>
-              <img
+              <span class="custom-dropdown__text">
+                <img src="./assets/icons/language.svg" alt="" />
+              </span>
+               <img
                 src="./assets/icons/chevron-down.svg"
                 class="custom-dropdown__arrow"
                 alt=""
@@ -214,7 +225,9 @@
             </button>
 
             <ul class="custom-dropdown__menu">
-              <li class="custom-dropdown__item">English</li>
+              <li class="custom-dropdown__item custom-dropdown__item--active">
+                English
+              </li>
               <li class="custom-dropdown__item">Hindi</li>
             </ul>
           </div>
@@ -249,11 +262,11 @@
               type="button"
               aria-label="User menu"
             >
-              <div class="user-dropdown__avatar">
+              <!-- <div class="user-dropdown__avatar">
                 <img src="./assets/images/user.png" alt="Shubham Pandey" />
-              </div>
+              </div> -->
 
-              <span class="user-dropdown__name">Shubham Pandey</span>
+              <span class="user-dropdown__name">Hi, Shubham</span>
 
               <img
                 class="user-dropdown__arrow"
@@ -281,16 +294,29 @@
         <!-- Dashboard summary section for future use -->
         <main class="dashboard">
           <!-- style="background-image: url('./assets/images/dashboard-banner.jpg');" -->
-          <section class="dashboard__hero" style="background-image: url('./assets/images/dashboard-banner.jpg');">
+          <section
+            class="dashboard__hero"
+            style="
+              background-image: url(&quot;./assets/images/dashboard-banner.jpg&quot;);
+            "
+          >
             <!-- <img src="./assets/images/dashboard-banner.jpg" alt="Urban Platform for deliverY of Online Governance" /> -->
             <div class="hero-content">
               <h1>UPYOG</h1>
-              <p><span>U</span>rban <span>P</span>latform for deliver<span>Y</span> of <span>O</span>nline <span>G</span>overnance</p>
+              <p>
+                <span>U</span>rban <span>P</span>latform for deliver<span
+                  >Y</span
+                >
+                of <span>O</span>nline <span>G</span>overnance
+              </p>
 
               <div class="hero-stats">
                 <article class="hero-stats__item">
                   <span class="hero-stats__icon">
-                    <img src="./assets/icons/applications-secondary.svg" alt="" />
+                    <img
+                      src="./assets/icons/applications-secondary.svg"
+                      alt=""
+                    />
                   </span>
 
                   <div class="hero-stats__content">
@@ -356,7 +382,9 @@
                     <p>APR-2024-001234</p>
                   </div>
 
-                  <span class="status-badge status-badge--approved">Approved</span>
+                  <span class="status-badge status-badge--approved"
+                    >Approved</span
+                  >
                 </div>
 
                 <div class="activity-list__item">
@@ -369,7 +397,9 @@
                     <p>APR-2024-001234</p>
                   </div>
 
-                  <span class="status-badge status-badge--approved">Approved</span>
+                  <span class="status-badge status-badge--approved"
+                    >Approved</span
+                  >
                 </div>
 
                 <div class="activity-list__item">
@@ -382,7 +412,9 @@
                     <p>APR-2024-001234</p>
                   </div>
 
-                  <span class="status-badge status-badge--in-review">In Review</span>
+                  <span class="status-badge status-badge--in-review"
+                    >In Review</span
+                  >
                 </div>
 
                 <div class="activity-list__item">
@@ -403,7 +435,8 @@
                   Go to My Applications
                   <img
                     src="./assets/icons/arrow-right.svg"
-                    alt="" aria-hidden="true"
+                    alt=""
+                    aria-hidden="true"
                   />
                 </span>
               </button>
@@ -485,7 +518,8 @@
                   View All Notifications
                   <img
                     src="./assets/icons/arrow-right.svg"
-                    alt="" aria-hidden="true"
+                    alt=""
+                    aria-hidden="true"
                   />
                 </span>
               </button>
@@ -577,7 +611,8 @@
                   View All Upcoming Events
                   <img
                     src="./assets/icons/arrow-right.svg"
-                    alt="" aria-hidden="true"
+                    alt=""
+                    aria-hidden="true"
                   />
                 </span>
               </button>

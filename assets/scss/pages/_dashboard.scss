@@ -46,7 +46,7 @@
         line-height: 36px;
         font-weight: 800;
         letter-spacing: 0.01em;
-        color: #ffffff;
+        color: $color-light;
         margin-bottom: 5px;
 
         @include tablet {
@@ -63,7 +63,7 @@
           font-size: 18px;
           line-height: 28px;
           font-weight: 400;
-          color: #ffffff;
+          color: $color-light;
           letter-spacing: 0.01em;
           margin-bottom: 12px;
 
@@ -87,7 +87,7 @@
     }
 
     .hero-stats {
-      background: rgba($color: #fff, $alpha: 1);
+      background: rgba($color: #fff, $alpha: 0.7);
       display: flex;
       border-radius: 10px;
       flex-direction: column;
@@ -105,7 +105,7 @@
         gap: 12px;
         padding: 12px;
         min-width: 180px;
-        border: 1px solid rgba($color: #f0e9f7, $alpha: 1);
+        border: 1px solid rgba($color: #f0e9f7, $alpha: 0.4);
 
         border-radius: 10px;
 
@@ -156,6 +156,11 @@
             border-left-width: 0;
             border-top-width: 1px;
           }
+
+          @include large-desktop {
+            border-left-width: 1px;
+            border-top-width: 0;
+          }
         }
 
         &:last-of-type {
@@ -163,6 +168,11 @@
           @include tablet {
             border-right-width: 0;
             border-bottom-width: 1px;
+
+            @include large-desktop {
+              border-right-width: 1px;
+              border-bottom-width: 0;
+            }
           }
         }
       }
@@ -189,7 +199,7 @@
 
       &__count {
         font-size: 22px;
-        color: #584f74;
+        color: $text-secondary;
         line-height: 28px;
         font-weight: 600;
 
@@ -204,7 +214,7 @@
 
       &__label {
         font-size: 13px;
-        color: #5f5875;
+        color: $text-light;
         line-height: 18px;
         font-weight: 400;
 
@@ -237,7 +247,7 @@
       width: 100%;
       border: 1px solid #e8e1f0;
       border-radius: 12px;
-      background: #ffffff;
+      background: $color-light;
       padding: 20px;
 
       @include large-desktop {
@@ -248,7 +258,7 @@
         font-size: 13px;
         height: 40px;
         span {
-          color: #584f74;
+          color: $text-secondary;
         }
       }
 
@@ -263,7 +273,7 @@
         margin-bottom: 15px;
 
         a {
-          color: #584f74;
+          color: $text-secondary;
           font-size: 12px;
           text-decoration: underline;
           line-height: normal;
@@ -279,7 +289,7 @@
       gap: 15px;
 
       @include large-desktop {
-        max-height: 195px;
+        height: 195px;
         overflow: auto;
       }
 
@@ -359,13 +369,13 @@
         strong {
           font-size: 14px;
           line-height: auto;
-          color: #584f74;
+          color: $text-secondary;
         }
 
         em {
           font-size: 10px;
           line-height: auto;
-          color: #584f74;
+          color: $text-secondary;
           font-style: normal;
         }
 
@@ -383,7 +393,7 @@
         h4 {
           font-size: 12px;
           font-weight: 600;
-          color: #21182c;
+          color: $text-default;
           line-height: 16px;
           margin-bottom: 2px;
         }
@@ -392,7 +402,7 @@
           font-size: 11px;
           font-weight: 400;
           line-height: 14px;
-          color: #5f5875;
+          color: $text-light;
 
           & + p {
             margin-top: 2px;

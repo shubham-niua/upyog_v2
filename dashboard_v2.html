@@ -1,0 +1,513 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Basic document meta information -->
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./assets/favicon/favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Google Font: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Main stylesheet -->
+    <link rel="stylesheet" href="./assets/css/style.css" />
+
+    <!-- Page script -->
+    <script src="./assets/scripts/onboarding.js" defer></script>
+
+    <!-- Page title -->
+    <title>UPYOG</title>
+  </head>
+
+  <body>
+    <!-- Main application layout -->
+    <main class="layout">
+      <!-- Sidebar navigation -->
+      <aside class="layout__sidebar collapsed" id="sidebar">
+        <!-- Application logo -->
+        <div class="logo">
+          <img
+            src="./assets/images/logo-secondary.png"
+            alt="Urban Platform for deliverY of Online Governance"
+          />
+
+          <img
+            src="./assets/images/logo-mobile.png"
+            alt="Urban Platform for deliverY of Online Governance"
+          />
+        </div>
+
+        <!-- Sidebar user information -->
+        <div class="user-info">
+          <div class="user-icon">
+            <img src="./assets/images/user.png" alt="UPYOG User" />
+          </div>
+          <p id="userName">SP</p>
+          <span>+91-8882415921</span>
+          <span>shubhampandey@niua.org</span>
+        </div>
+
+        <!-- Scrollable sidebar menu wrapper -->
+        <div class="wrapper custom-scrollbar">
+          <!-- Primary navigation links -->
+          <ul>
+            <li class="active">
+              <a href="#"
+                ><img
+                  src="./assets/icons/dashboard.svg"
+                  alt="Dashboard"
+                />Dashboard</a
+              >
+            </li>
+            <li>
+              <a href="#"
+                ><img
+                  src="./assets/icons/advertisement.svg"
+                  alt="Advertisement"
+                />Advertisement</a
+              >
+            </li>
+            <li>
+              <a href="#"
+                ><img src="./assets/icons/bills.svg" alt="Bills" />Bills
+                Accounting</a
+              >
+            </li>
+            <li>
+              <a href="#"
+                ><img src="./assets/icons/birth.svg" alt="Birth" />Birth</a
+              >
+            </li>
+            <li>
+              <a href="#"
+                ><img src="./assets/icons/chb.svg" alt="CHB" />Community Hall
+                Booking</a
+              >
+            </li>
+            <!-- <li>
+              <a href="#"><img src="./assets/icons/cm.svg" alt="CM" />Construction &amp; Demolition</a>
+            </li>
+            <li>
+              <a href="#"><img src="./assets/icons/death.svg" alt="Death" />Death</a>
+            </li>
+            <li>
+              <a href="#"><img src="./assets/icons/e-waste.svg" alt="E-waste" />E-waste</a>
+            </li>
+            <li>
+              <a href="#"><img src="./assets/icons/fire-noc.svg" alt="Fire NOC" />Fire NOC</a>
+            </li>
+            <li>
+              <a href="#"><img src="./assets/icons/property-tax.svg" alt="Property Tax" />Property Tax</a>
+            </li> -->
+          </ul>
+
+          <!-- Sidebar menu divider -->
+          <div class="divider"></div>
+
+          <!-- Secondary navigation links -->
+          <ul>
+            <li>
+              <a href="#"
+                ><img
+                  src="./assets/icons/applications.svg"
+                  alt="My Applications"
+                />My Applications</a
+              >
+            </li>
+            <li>
+              <a href="#"
+                ><img src="./assets/icons/documents.svg" alt="My Documents" />My
+                Documents</a
+              >
+            </li>
+            <li>
+              <a href="#"
+                ><img src="./assets/icons/support.svg" alt="Support" />Support
+                &amp; Help</a
+              >
+            </li>
+            <li>
+              <a href="#"
+                ><img
+                  src="./assets/icons/settings.svg"
+                  alt="Settings"
+                />Settings</a
+              >
+            </li>
+          </ul>
+        </div>
+
+        <!-- Sidebar logout button -->
+        <button type="button" class="button secondary">
+          <span>
+            <img
+              src="./assets/icons/logout.svg"
+              alt="Logout from UPYOG"
+            />Logout
+          </span>
+        </button>
+      </aside>
+
+      <!-- Main content area -->
+      <section class="layout__content">
+        <!-- Top header -->
+        <header class="header">
+          <!-- Sidebar menu toggle button -->
+          <button class="menu" id="menu">
+            <img src="./assets/icons/menu.svg" alt="menu" />
+          </button>
+
+          <!-- Application logo -->
+          <div class="logo">
+            <img
+              width="100"
+              src="./assets/images/logo-secondary.png"
+              alt="Urban Platform for deliverY of Online Governance"
+            />
+          </div>
+
+          <!-- Global search field -->
+          <div class="form-field">
+            <em
+              ><img
+                src="./assets/icons/search.svg"
+                alt="Search services, applications, documents..."
+            /></em>
+            <input
+              type="text"
+              placeholder="Search services, applications, documents..."
+            />
+          </div>
+
+          <!-- City selection dropdown -->
+          <div class="custom-dropdown" data-dropdown>
+            <button class="custom-dropdown__toggle" type="button">
+              <span class="custom-dropdown__icon">
+                <img src="./assets/icons/location.svg" alt="" />
+              </span>
+              <span class="custom-dropdown__text">City A</span>
+              <img
+                src="./assets/icons/chevron-down.svg"
+                class="custom-dropdown__arrow"
+                alt=""
+              />
+            </button>
+
+            <ul class="custom-dropdown__menu">
+              <li class="custom-dropdown__item">City A</li>
+              <li class="custom-dropdown__item">City B</li>
+              <li class="custom-dropdown__item">City C</li>
+            </ul>
+          </div>
+
+          <!-- Header divider -->
+          <div class="divider"></div>
+
+          <!-- Language selection dropdown -->
+          <div
+            class="custom-dropdown custom-dropdown--icon-only"
+            data-dropdown
+          >
+            <button class="custom-dropdown__toggle" type="button">
+              <span class="custom-dropdown__text">
+                <img src="./assets/icons/language.svg" alt="" />
+              </span>
+               <img
+                src="./assets/icons/chevron-down.svg"
+                class="custom-dropdown__arrow"
+                alt=""
+              />
+            </button>
+
+            <ul class="custom-dropdown__menu">
+              <li class="custom-dropdown__item custom-dropdown__item--active">
+                English
+              </li>
+              <li class="custom-dropdown__item">Hindi</li>
+            </ul>
+          </div>
+
+          <!-- Header divider -->
+          <div class="divider"></div>
+
+          <!-- Notifications button -->
+          <div class="notifications">
+            <button
+              class="notifications__button"
+              type="button"
+              aria-label="Notifications"
+            >
+              <img
+                class="notifications__icon"
+                src="./assets/icons/bell.svg"
+                alt=""
+                aria-hidden="true"
+              />
+              <span class="notifications__badge">3</span>
+            </button>
+          </div>
+
+          <!-- Header divider -->
+          <div class="divider"></div>
+
+          <!-- User profile dropdown -->
+          <div class="user-dropdown">
+            <button
+              class="user-dropdown__toggle"
+              type="button"
+              aria-label="User menu"
+            >
+              <!-- <div class="user-dropdown__avatar">
+                <img src="./assets/images/user.png" alt="Shubham Pandey" />
+              </div> -->
+
+              <span class="user-dropdown__name">Hi, Shubham</span>
+
+              <img
+                class="user-dropdown__arrow"
+                src="./assets/icons/chevron-down.svg"
+                alt=""
+                aria-hidden="true"
+              />
+            </button>
+
+            <!-- User dropdown menu items -->
+            <div class="user-dropdown__menu">
+              <a href="#" class="user-dropdown__item">My Profile</a>
+              <a href="#" class="user-dropdown__item">Settings</a>
+              <a href="#" class="user-dropdown__item">Help</a>
+              <button
+                class="user-dropdown__item user-dropdown__item--logout"
+                type="button"
+              >
+                Logout
+              </button>
+            </div>
+          </div>
+        </header>
+
+        <!-- Dashboard summary section for future use -->
+        <main class="dashboard">
+
+          <section class="dashboard__services">dashboard__services</section>
+
+          <section class="dashboard-activity">
+            <article class="dashboard-activity__card">
+              <h3>
+                Recent Applications
+                <a href="#">View All</a>
+              </h3>
+              <div class="activity-list">
+                <div class="activity-list__item">
+                  <span class="activity-list__icon">
+                    <img src="./assets/icons/property-tax.svg" alt="" />
+                  </span>
+
+                  <div class="activity-list__content">
+                    <h4>Property Tax Management</h4>
+                    <p>APR-2024-001234</p>
+                  </div>
+
+                  <span class="status-badge status-badge--paid">Paid</span>
+                </div>
+
+                <div class="activity-list__item">
+                  <span class="activity-list__icon">
+                    <img src="./assets/icons/chb.svg" alt="" />
+                  </span>
+
+                  <div class="activity-list__content">
+                    <h4>Community Hall Booking</h4>
+                    <p>APR-2024-001234</p>
+                  </div>
+
+                  <span class="status-badge status-badge--approved"
+                    >Approved</span
+                  >
+                </div>
+
+                <div class="activity-list__item">
+                  <span class="activity-list__icon">
+                    <img src="./assets/icons/advertisement.svg" alt="" />
+                  </span>
+
+                  <div class="activity-list__content">
+                    <h4>Advertisement Renewal</h4>
+                    <p>APR-2024-001234</p>
+                  </div>
+
+                  <span class="status-badge status-badge--approved"
+                    >Approved</span
+                  >
+                </div>
+
+                <div class="activity-list__item">
+                  <span class="activity-list__icon">
+                    <img src="./assets/icons/birth.svg" alt="" />
+                  </span>
+
+                  <div class="activity-list__content">
+                    <h4>Birth Registration</h4>
+                    <p>APR-2024-001234</p>
+                  </div>
+
+                  <span class="status-badge status-badge--in-review"
+                    >In Review</span
+                  >
+                </div>
+              </div>
+              <button type="button" class="button secondary">
+                <span>
+                  Go to My Applications
+                  <img
+                    src="./assets/icons/arrow-right.svg"
+                    alt=""
+                    aria-hidden="true"
+                  />
+                </span>
+              </button>
+            </article>
+
+            <article class="dashboard-activity__card">
+              <h3>
+                Notifications
+                <a href="#">View All</a>
+              </h3>
+              <div class="activity-list activity-list__with-border">
+                <div class="activity-list__item">
+                  <span class="activity-list__icon">
+                    <img src="./assets/icons/property-tax.svg" alt="" />
+                  </span>
+
+                  <div class="activity-list__content">
+                    <h4>Property Tax Management</h4>
+                    <p>Receipt No: PT-2024-556677</p>
+                  </div>
+
+                  <span>10:30 AM</span>
+                </div>
+
+                <div class="activity-list__item">
+                  <span class="activity-list__icon">
+                    <img src="./assets/icons/chb.svg" alt="" />
+                  </span>
+
+                  <div class="activity-list__content">
+                    <h4>Community Hall Booking</h4>
+                    <p>Booking ID: CHB-2024-7788</p>
+                  </div>
+
+                  <span>10:30 AM</span>
+                </div>
+
+                <div class="activity-list__item">
+                  <span class="activity-list__icon">
+                    <img src="./assets/icons/advertisement.svg" alt="" />
+                  </span>
+
+                  <div class="activity-list__content">
+                    <h4>Advertisement Renewal</h4>
+                    <p>Renewal ID: ADV-2024-7788</p>
+                  </div>
+
+                  <span>10:30 AM</span>
+                </div>
+
+                <div class="activity-list__item">
+                  <span class="activity-list__icon">
+                    <img src="./assets/icons/birth.svg" alt="" />
+                  </span>
+
+                  <div class="activity-list__content">
+                    <h4>Birth Registration</h4>
+                    <p>Registration ID: BR-2024-7788</p>
+                  </div>
+
+                  <span>10:30 AM</span>
+                </div>
+              </div>
+              <button type="button" class="button secondary">
+                <span>
+                  View All Notifications
+                  <img
+                    src="./assets/icons/arrow-right.svg"
+                    alt=""
+                    aria-hidden="true"
+                  />
+                </span>
+              </button>
+            </article>
+
+            <article class="dashboard-activity__card">
+              <h3>
+                Upcoming Events
+                <a href="#">View All</a>
+              </h3>
+              <div class="activity-list activity-list__with-border">
+                <div class="activity-list__item">
+                  <span class="activity-list__icon rounded">
+                    <strong>26</strong>
+                    <em>JUN</em>
+                  </span>
+
+                  <div class="activity-list__content">
+                    <h4>Clean City Drive</h4>
+                    <p>Connaught Place, Delhi</p>
+                    <p>10:30 AM - 11:00 AM</p>
+                  </div>
+
+                  <button class="button primary">Register</button>
+                </div>
+
+                <div class="activity-list__item">
+                  <span class="activity-list__icon rounded">
+                    <strong>26</strong>
+                    <em>JUN</em>
+                  </span>
+
+                  <div class="activity-list__content">
+                    <h4>Clean City Drive</h4>
+                    <p>Connaught Place, Delhi</p>
+                    <p>10:30 AM - 11:00 AM</p>
+                  </div>
+
+                  <button class="button primary">Register</button>
+                </div>
+
+                <div class="activity-list__item">
+                  <span class="activity-list__icon rounded">
+                    <strong>26</strong>
+                    <em>JUN</em>
+                  </span>
+
+                  <div class="activity-list__content">
+                    <h4>Clean City Drive</h4>
+                    <p>Connaught Place, Delhi</p>
+                    <p>10:30 AM - 11:00 AM</p>
+                  </div>
+
+                  <button class="button primary">Register</button>
+                </div>
+              </div>
+              <button type="button" class="button secondary">
+                <span>
+                  View All Upcoming Events
+                  <img
+                    src="./assets/icons/arrow-right.svg"
+                    alt=""
+                    aria-hidden="true"
+                  />
+                </span>
+              </button>
+            </article>
+          </section>
+        </main>
+      </section>
+    </main>
+  </body>
+</html>

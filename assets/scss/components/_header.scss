@@ -7,12 +7,12 @@
   padding: 0 10px;
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 12px;
   //   border-bottom: 1px solid #E8E1F0;
 
-  @include tablet {
-    gap: 10px;
-  }
+  // @include tablet {
+  //   gap: 10px;
+  // }
 
   @include desktop {
     height: $header-height;
@@ -32,12 +32,13 @@
 
   .divider {
     width: 1px;
-    height: 20px;
+    height: 12px;
     background: #e8e1f0;
-    display: none;
+    // display: none;
 
     @include tablet {
       display: block;
+      height: 20px;
     }
   }
 
@@ -73,14 +74,13 @@
 
   .custom-dropdown {
     position: relative;
-    display: none;
+    // display: none;
 
     @include tablet {
       display: block;
     }
 
     &__toggle {
-      
       border: none;
       background: #ffffff;
       color: #17122b;
@@ -93,11 +93,22 @@
       cursor: pointer;
 
       @include desktop {
-        padding: 0 10px;
-        border: 1.5px solid #dcd3ea;
+        // padding: 0 10px;
+        // border: 1.5px solid #dcd3ea;
         height: 40px;
         gap: 8px;
-        border-radius: 8px;
+        // border-radius: 8px;
+      }
+    }
+
+    &__text {
+      
+      display: inline-flex;
+
+      img {
+        width: 24px;
+        height: 24px;
+        display: block;
       }
     }
 
@@ -135,15 +146,24 @@
       transform: translateY(6px);
       transition: 0.2s ease;
       z-index: 50;
+      display: flex;
+      flex-direction: column;
+      gap: 2px
     }
 
     &__item {
-      padding: 9px 10px;
-      border-radius: 8px;
+      padding: 6px 10px;
+      border-radius: 6px;
       color: #17122b;
-      font-size: 14px;
+      font-size: 13px;
       cursor: pointer;
       white-space: nowrap;
+
+      &--active {
+        background: #f5f0fb;
+        font-weight: 700;
+
+      }
 
       &:hover {
         background: #f5f0fb;

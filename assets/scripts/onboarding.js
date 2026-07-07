@@ -72,7 +72,20 @@ document.addEventListener("DOMContentLoaded", function () {
 
     items.forEach((item) => {
       item.addEventListener("click", function () {
-        text.textContent = item.textContent.trim();
+        const isIconOnlyDropdown = dropdown.classList.contains(
+          "custom-dropdown--icon-only"
+        );
+
+        items.forEach((dropdownItem) => {
+          dropdownItem.classList.remove("custom-dropdown__item--active");
+        });
+
+        item.classList.add("custom-dropdown__item--active");
+
+        if (!isIconOnlyDropdown) {
+          text.textContent = item.textContent.trim();
+        }
+
         dropdown.classList.remove("custom-dropdown--open");
       });
     });

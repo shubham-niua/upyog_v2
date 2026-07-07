@@ -2,7 +2,11 @@
 @use "../utils/mixins" as *;
 
 .notifications {
-  margin-left: auto;
+  // margin-left: auto;
+
+  & + .divider { 
+    display: none;
+  }
 
   @include tablet {
     margin-left: 0;
@@ -24,8 +28,8 @@
     height: 18px;
     padding: 0 4px;
     border-radius: 50%;
-    background: #D85A5A;
-    color: #fff;
+    background: $bg-notification;
+    color: $color-light;
     font-size: 10px;
     font-weight: 700;
     line-height: 10px;
